@@ -1,0 +1,1272 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sangam Deora | Full-Stack MERN &amp; AI/ML Developer</title>
+
+  <!-- SEO & Social Meta Tags -->
+  <meta name="description"
+    content="Portfolio of Sangam Deora - MCA (AI & ML) student & Full-Stack MERN Developer based in Jaipur, Rajasthan, India. Skilled in React.js, Node.js, Express.js, MongoDB, PostgreSQL, RESTful APIs, and scalable system design.">
+  <meta name="keywords"
+    content="Sangam Deora, Full-Stack Developer, MERN Stack, Software Developer, React.js, Node.js, MongoDB, PostgreSQL, Python, AI/ML, Jaipur, Portfolio">
+  <meta name="author" content="Sangam Deora">
+
+  <!-- Favicon / Monogram Icon -->
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='48' fill='%230f172a'/><text x='50%' y='58%' font-size='42' font-family='sans-serif' font-weight='900' fill='%2300e5ff' text-anchor='middle' dominant-baseline='middle'>SD</text></svg>">
+
+  <!-- Google Fonts: Syne, Outfit & Space Grotesk -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Syne:wght@600;700;800&family=Space+Grotesk:wght@500;700&display=swap"
+    rel="stylesheet">
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="style.css?v=1.0">
+</head>
+
+<body>
+
+  <!-- Ambient Background Glow Elements -->
+  <div class="ambient-glow glow-1"></div>
+  <div class="ambient-glow glow-2"></div>
+  <div class="ambient-glow glow-3"></div>
+
+  <!-- Mouse Spotlight Glow -->
+  <div id="cursor-glow" class="cursor-glow"></div>
+
+  <!-- ==================== HEADER & NAVBAR ==================== -->
+  <header id="header" class="site-header">
+    <div class="nav-container">
+      <a href="#hero" class="brand-logo" id="brand-logo" aria-label="Sangam Deora Homepage">
+        <div class="logo-badge">
+          <span class="logo-rd">SD</span>
+          <i class="fa-solid fa-crown crown-icon"></i>
+        </div>
+        <div class="brand-text">
+          <span class="brand-name">SANGAM DEORA</span>
+          <span class="brand-sub">FULL-STACK DEVELOPER</span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav class="nav-menu" id="nav-menu">
+        <ul class="nav-list">
+          <li><a href="#hero" class="nav-link active" id="nav-link-hero">Home</a></li>
+          <li><a href="#about" class="nav-link" id="nav-link-about">About</a></li>
+          <li><a href="#skills" class="nav-link" id="nav-link-skills">Skills</a></li>
+          <li><a href="#portfolio" class="nav-link" id="nav-link-portfolio">Projects</a></li>
+          <li><a href="#education" class="nav-link" id="nav-link-education">Education</a></li>
+          <li><a href="#resume" class="nav-link" id="nav-link-resume">Resume</a></li>
+          <li><a href="#contact" class="nav-link" id="nav-link-contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <!-- Nav Actions -->
+      <div class="nav-actions">
+        <a href="#contact" class="btn btn-primary btn-sm nav-cta" id="nav-cta-btn">
+          <span>Let's Talk</span>
+          <i class="fa-solid fa-arrow-right"></i>
+        </a>
+        <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+          <span class="hamburger-bar"></span>
+          <span class="hamburger-bar"></span>
+          <span class="hamburger-bar"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Menu -->
+  <div class="mobile-drawer" id="mobile-drawer">
+    <ul class="mobile-nav-list">
+      <li><a href="#hero" class="mobile-nav-link" id="mob-hero">Home</a></li>
+      <li><a href="#about" class="mobile-nav-link" id="mob-about">About</a></li>
+      <li><a href="#skills" class="mobile-nav-link" id="mob-skills">Skills</a></li>
+      <li><a href="#portfolio" class="mobile-nav-link" id="mob-portfolio">Projects</a></li>
+      <li><a href="#education" class="mobile-nav-link" id="mob-education">Education</a></li>
+      <li><a href="#resume" class="mobile-nav-link" id="mob-resume">Resume</a></li>
+      <li><a href="#contact" class="mobile-nav-link" id="mob-contact">Contact</a></li>
+    </ul>
+    <div class="mobile-contact-bar">
+      <a href="tel:+919079291659" class="mobile-contact-chip">
+        <i class="fa-solid fa-phone"></i> +91 9079291659
+      </a>
+      <a href="mailto:sangamdeora622@gmail.com" class="mobile-contact-chip">
+        <i class="fa-solid fa-envelope"></i> sangamdeora622@gmail.com
+      </a>
+      <a href="https://github.com/Deorasangam" target="_blank" rel="noopener noreferrer" class="mobile-contact-chip">
+        <i class="fa-brands fa-github"></i> github.com/Deorasangam
+      </a>
+    </div>
+  </div>
+
+  <main id="main-content">
+    <!-- ==================== HERO SECTION ==================== -->
+    <section id="hero" class="hero-section">
+      <div class="container hero-grid">
+        <!-- Hero Text -->
+        <div class="hero-content">
+          <div class="badge-pill hero-badge" id="hero-status-badge">
+            <span class="status-indicator"></span>
+            <span>Open to Software Developer &amp; Full-Stack Roles</span>
+          </div>
+
+          <h1 class="hero-title">
+            <span class="title-sub">HELLO, I'M</span>
+            <span class="title-name gradient-text">SANGAM DEORA</span>
+            <span class="title-role">Full-Stack MERN &amp; AI/ML Software Developer</span>
+          </h1>
+
+          <div class="hero-quote-card">
+            <i class="fa-solid fa-quote-left quote-icon"></i>
+            <p class="quote-text">“Clean Code, Scalable Systems, Real Impact.”</p>
+          </div>
+
+          <p class="hero-description">
+            MCA student specializing in Artificial Intelligence and Machine Learning, with hands-on experience building
+            full-stack web applications on the MERN stack. Skilled in RESTful API design, database management, clean
+            coding practices, and scalable system design.
+          </p>
+
+          <!-- Contact Highlight Box in Hero -->
+          <div class="hero-quick-contacts">
+            <div class="contact-pill" id="quick-phone-pill">
+              <i class="fa-solid fa-phone text-accent"></i>
+              <a href="tel:+919079291659" class="contact-value">+91 9079291659</a>
+              <button class="copy-btn" id="hero-copy-phone" title="Copy Phone Number" aria-label="Copy phone number">
+                <i class="fa-regular fa-copy"></i>
+              </button>
+            </div>
+
+            <div class="contact-pill" id="quick-email-pill">
+              <i class="fa-solid fa-envelope text-accent"></i>
+              <a href="mailto:sangamdeora622@gmail.com" class="contact-value">sangamdeora622@gmail.com</a>
+              <button class="copy-btn" id="hero-copy-email" title="Copy Email Address" aria-label="Copy email address">
+                <i class="fa-regular fa-copy"></i>
+              </button>
+            </div>
+          </div>
+
+          <div class="hero-actions">
+            <a href="#portfolio" class="btn btn-primary" id="hero-view-work-btn">
+              <span>View My Projects</span>
+              <i class="fa-solid fa-arrow-down"></i>
+            </a>
+            <a href="https://github.com/Deorasangam" target="_blank" rel="noopener noreferrer" class="btn btn-outline"
+              id="hero-github-btn">
+              <i class="fa-brands fa-github"></i>
+              <span>GitHub</span>
+            </a>
+            <a href="https://www.linkedin.com/in/sangam-deora" target="_blank" rel="noopener noreferrer"
+              class="btn btn-outline" id="hero-linkedin-btn">
+              <i class="fa-brands fa-linkedin-in"></i>
+              <span>LinkedIn</span>
+            </a>
+            <a href="#resume" class="btn btn-outline" id="hero-view-cv-btn">
+              <i class="fa-solid fa-file-invoice"></i>
+              <span>View Resume</span>
+            </a>
+          </div>
+
+          <!-- Key Highlights Bar -->
+          <div class="hero-stats">
+            <div class="stat-card">
+              <span class="stat-number">MERN</span>
+              <span class="stat-label">Full-Stack Specialist</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-card">
+              <span class="stat-number">85%</span>
+              <span class="stat-label">MCA (AI &amp; ML) • JECRC</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-card">
+              <span class="stat-number">Jaipur</span>
+              <span class="stat-label">Rajasthan, India</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Visual / Portrait Card -->
+        <div class="hero-visual">
+          <div class="visual-card-wrap">
+            <div class="portrait-halo"></div>
+
+            <div class="portrait-card">
+              <img src="assets/sangam-avatar.svg" alt="Sangam Deora - Full-Stack MERN & AI/ML Developer"
+                class="portrait-image" id="hero-portrait-img">
+
+              <!-- Floating Tech Stack Badges -->
+              <div class="floating-badge badge-react" title="React.js">
+                <span class="tech-icon-text"><i class="fa-brands fa-react"></i></span>
+                <span class="badge-label">React.js</span>
+              </div>
+
+              <div class="floating-badge badge-node" title="Node.js & Express.js">
+                <span class="tech-icon-text"><i class="fa-brands fa-node-js"></i></span>
+                <span class="badge-label">Node.js</span>
+              </div>
+
+              <div class="floating-badge badge-mongo" title="MongoDB & PostgreSQL">
+                <span class="tech-icon-text"><i class="fa-solid fa-database"></i></span>
+                <span class="badge-label">MongoDB</span>
+              </div>
+
+              <div class="floating-badge badge-python" title="Python & AI/ML">
+                <span class="tech-icon-text"><i class="fa-brands fa-python"></i></span>
+                <span class="badge-label">Python / AI</span>
+              </div>
+
+              <div class="floating-badge badge-tw" title="Tailwind CSS">
+                <span class="tech-icon-text"><i class="fa-solid fa-wind"></i></span>
+                <span class="badge-label">Tailwind</span>
+              </div>
+
+              <!-- Location Tag -->
+              <div class="floating-tag location-tag">
+                <i class="fa-solid fa-location-dot"></i>
+                <span>Jaipur, Rajasthan</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== ABOUT SECTION ==================== -->
+    <section id="about" class="section about-section">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-tag">WHO I AM</span>
+          <h2 class="section-title">About Me &amp; Engineering Vision</h2>
+          <p class="section-subtitle">Combining full-stack MERN craftsmanship with AI/ML specialization and strong
+            computer science fundamentals.</p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-card main-bio-card">
+            <div class="bio-header">
+              <div class="bio-avatar-chip">
+                <span class="bio-avatar-letter">S</span>
+              </div>
+              <div>
+                <h3 class="bio-name">Sangam Deora</h3>
+                <p class="bio-sub">Software Developer • MERN Stack &amp; AI/ML</p>
+              </div>
+            </div>
+            <p class="bio-lead">
+              “MCA student specializing in Artificial Intelligence and Machine Learning, with hands-on experience
+              building full-stack web applications on the MERN stack.”
+            </p>
+            <p class="bio-body">
+              Based in <strong>Jaipur, Rajasthan</strong> and pursuing my Master of Computer Applications at
+              <strong>JECRC University (85%)</strong>, I focus on RESTful API design, relational and NoSQL database
+              management, responsive UI engineering, and scalable system architecture. I am actively seeking a Software
+              Developer or Full-Stack Developer role where I can ship reliable, user-centric products.
+            </p>
+
+            <div class="signature-quote">
+              <span class="quote-handwriting">Clean Code, Scalable Systems, Real Impact</span>
+            </div>
+
+            <!-- Contact quick links inside about -->
+            <div class="about-contact-strip">
+              <a href="tel:+919079291659" class="strip-item">
+                <i class="fa-solid fa-phone"></i>
+                <span>+91-9079291659</span>
+              </a>
+              <a href="mailto:sangamdeora622@gmail.com" class="strip-item">
+                <i class="fa-solid fa-envelope"></i>
+                <span>sangamdeora622@gmail.com</span>
+              </a>
+              <div class="strip-item">
+                <i class="fa-solid fa-location-dot"></i>
+                <span>Jaipur, Rajasthan</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Feature Pillars -->
+          <div class="about-pillars">
+            <div class="pillar-card">
+              <div class="pillar-icon-box cyan">
+                <i class="fa-solid fa-layer-group"></i>
+              </div>
+              <div class="pillar-content">
+                <h4>Full-Stack MERN Engineering</h4>
+                <p>Building end-to-end web applications with React.js, Node.js, Express.js, and MongoDB—from responsive
+                  storefronts to multi-role admin dashboards.</p>
+              </div>
+            </div>
+
+            <div class="pillar-card">
+              <div class="pillar-icon-box gold">
+                <i class="fa-solid fa-server"></i>
+              </div>
+              <div class="pillar-content">
+                <h4>RESTful APIs &amp; Database Design</h4>
+                <p>Architecting clean RESTful endpoints, data models, and CRUD workflows across MongoDB, SQL, and
+                  PostgreSQL, validated thoroughly with Postman.</p>
+              </div>
+            </div>
+
+            <div class="pillar-card">
+              <div class="pillar-icon-box violet">
+                <i class="fa-solid fa-wand-magic-sparkles"></i>
+              </div>
+              <div class="pillar-content">
+                <h4>Responsive UI &amp; Luxury UX</h4>
+                <p>Designing intuitive navigation, dynamic CMS page builders, and modern product presentation layouts
+                  using HTML5, React.js, and Tailwind CSS.</p>
+              </div>
+            </div>
+
+            <div class="pillar-card">
+              <div class="pillar-icon-box green">
+                <i class="fa-solid fa-brain"></i>
+              </div>
+              <div class="pillar-content">
+                <h4>AI/ML, DSA &amp; Scalable Systems</h4>
+                <p>Applying Data Structures &amp; Algorithms, AI/ML fundamentals, and clean coding practices across C++,
+                  Java, JavaScript, and Python.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Developer Profiles & Workflow Card -->
+        <div class="languages-card">
+          <div class="lang-header">
+            <i class="fa-solid fa-code-branch lang-icon"></i>
+            <div>
+              <h4 class="lang-title">Developer Profiles &amp; Engineering Stack</h4>
+              <p class="lang-desc">Connect with my code repositories, professional profile, and core development tools.
+              </p>
+            </div>
+          </div>
+          <div class="lang-pills">
+            <a href="https://github.com/Deorasangam" target="_blank" rel="noopener noreferrer" class="lang-pill link-pill">
+              <i class="fa-brands fa-github"></i> github.com/Deorasangam
+            </a>
+            <a href="https://www.linkedin.com/in/sangam-deora" target="_blank" rel="noopener noreferrer"
+              class="lang-pill link-pill">
+              <i class="fa-brands fa-linkedin"></i> linkedin.com/in/sangam-deora
+            </a>
+            <span class="lang-pill"><i class="fa-solid fa-check"></i> Git &amp; Postman <small>(Workflow)</small></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SKILLS SECTION ==================== -->
+    <section id="skills" class="section skills-section">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-tag">TOOLSET &amp; EXPERTISE</span>
+          <h2 class="section-title">Technical Skills &amp; Stack</h2>
+          <p class="section-subtitle">Core languages, frameworks, databases, and engineering concepts applied across
+            full-stack projects.</p>
+        </div>
+
+        <!-- Main Tech Stack Cards -->
+        <div class="software-grid">
+          <!-- Frontend -->
+          <div class="software-card" data-skill="92">
+            <div class="card-head">
+              <div class="adobe-logo fe-bg"><i class="fa-brands fa-react"></i></div>
+              <div class="sw-title">
+                <h3>Frontend Development</h3>
+                <span class="sw-tag">HTML5 • React.js • Tailwind CSS</span>
+              </div>
+              <div class="sw-pct">92%</div>
+            </div>
+            <div class="meter-track">
+              <div class="meter-fill ps-fill" style="width: 92%;"></div>
+            </div>
+            <ul class="sw-features">
+              <li><i class="fa-solid fa-angle-right"></i> Component-Based UI with React.js</li>
+              <li><i class="fa-solid fa-angle-right"></i> Rapid Responsive Styling with Tailwind CSS</li>
+              <li><i class="fa-solid fa-angle-right"></i> Semantic HTML5 &amp; Intuitive Navigation</li>
+              <li><i class="fa-solid fa-angle-right"></i> Cross-Device E-Commerce &amp; Admin Views</li>
+            </ul>
+          </div>
+
+          <!-- Backend -->
+          <div class="software-card" data-skill="90">
+            <div class="card-head">
+              <div class="adobe-logo be-bg"><i class="fa-brands fa-node-js"></i></div>
+              <div class="sw-title">
+                <h3>Backend &amp; APIs</h3>
+                <span class="sw-tag">Node.js • Express.js • RESTful APIs</span>
+              </div>
+              <div class="sw-pct">90%</div>
+            </div>
+            <div class="meter-track">
+              <div class="meter-fill ai-fill" style="width: 90%;"></div>
+            </div>
+            <ul class="sw-features">
+              <li><i class="fa-solid fa-angle-right"></i> Scalable Server Logic with Node.js &amp; Express.js</li>
+              <li><i class="fa-solid fa-angle-right"></i> Clean RESTful API Architecture &amp; Routing</li>
+              <li><i class="fa-solid fa-angle-right"></i> Dynamic CMS Page &amp; Property Workflows</li>
+              <li><i class="fa-solid fa-angle-right"></i> Endpoint Testing &amp; Validation via Postman</li>
+            </ul>
+          </div>
+
+          <!-- Databases -->
+          <div class="software-card" data-skill="88">
+            <div class="card-head">
+              <div class="adobe-logo db-bg"><i class="fa-solid fa-database"></i></div>
+              <div class="sw-title">
+                <h3>Database Management</h3>
+                <span class="sw-tag">MongoDB • SQL • PostgreSQL</span>
+              </div>
+              <div class="sw-pct">88%</div>
+            </div>
+            <div class="meter-track">
+              <div class="meter-fill db-fill" style="width: 88%;"></div>
+            </div>
+            <ul class="sw-features">
+              <li><i class="fa-solid fa-angle-right"></i> Document Schema Design in MongoDB</li>
+              <li><i class="fa-solid fa-angle-right"></i> Relational Modeling with SQL &amp; PostgreSQL</li>
+              <li><i class="fa-solid fa-angle-right"></i> Property, User &amp; Inquiry Data Pipelines</li>
+              <li><i class="fa-solid fa-angle-right"></i> Structured Queries &amp; Data Integrity</li>
+            </ul>
+          </div>
+
+          <!-- Programming Languages -->
+          <div class="software-card" data-skill="90">
+            <div class="card-head">
+              <div class="adobe-logo lang-bg"><i class="fa-solid fa-code"></i></div>
+              <div class="sw-title">
+                <h3>Programming Languages</h3>
+                <span class="sw-tag">C++ • Java • JavaScript • Python</span>
+              </div>
+              <div class="sw-pct">90%</div>
+            </div>
+            <div class="meter-track">
+              <div class="meter-fill pr-fill" style="width: 90%;"></div>
+            </div>
+            <ul class="sw-features">
+              <li><i class="fa-solid fa-angle-right"></i> JavaScript (ES6+) for Full-Stack Web Apps</li>
+              <li><i class="fa-solid fa-angle-right"></i> Python for AI/ML &amp; Automation</li>
+              <li><i class="fa-solid fa-angle-right"></i> C++ &amp; Java for DSA &amp; OOP Systems</li>
+              <li><i class="fa-solid fa-angle-right"></i> Clean Coding Practices &amp; Modularity</li>
+            </ul>
+          </div>
+
+          <!-- Core Concepts -->
+          <div class="software-card" data-skill="85">
+            <div class="card-head">
+              <div class="adobe-logo core-bg"><i class="fa-solid fa-microchip"></i></div>
+              <div class="sw-title">
+                <h3>Core CS &amp; AI/ML</h3>
+                <span class="sw-tag">DSA • AI/ML Fundamentals • System Design</span>
+              </div>
+              <div class="sw-pct">85%</div>
+            </div>
+            <div class="meter-track">
+              <div class="meter-fill ae-fill" style="width: 85%;"></div>
+            </div>
+            <ul class="sw-features">
+              <li><i class="fa-solid fa-angle-right"></i> Data Structures and Algorithms (DSA)</li>
+              <li><i class="fa-solid fa-angle-right"></i> AI &amp; Machine Learning Fundamentals (MCA)</li>
+              <li><i class="fa-solid fa-angle-right"></i> Scalable System Design Foundations</li>
+              <li><i class="fa-solid fa-angle-right"></i> Problem Solving &amp; Algorithmic Thinking</li>
+            </ul>
+          </div>
+
+          <!-- Tools & Specializations Card -->
+          <div class="software-card spec-card">
+            <div class="card-head">
+              <div class="adobe-logo spec-bg"><i class="fa-solid fa-screwdriver-wrench"></i></div>
+              <div class="sw-title">
+                <h3>Tools &amp; Core Domains</h3>
+                <span class="sw-tag">Developer Workflow</span>
+              </div>
+            </div>
+            <div class="disciplines-cloud">
+              <span class="disc-chip"><i class="fa-brands fa-git-alt"></i> Git</span>
+              <span class="disc-chip"><i class="fa-brands fa-github"></i> GitHub</span>
+              <span class="disc-chip"><i class="fa-solid fa-paper-plane"></i> Postman</span>
+              <span class="disc-chip"><i class="fa-solid fa-plug"></i> RESTful APIs</span>
+              <span class="disc-chip"><i class="fa-solid fa-layer-group"></i> MERN Stack</span>
+              <span class="disc-chip"><i class="fa-solid fa-wind"></i> Tailwind CSS</span>
+              <span class="disc-chip"><i class="fa-solid fa-table-columns"></i> Admin Dashboards</span>
+              <span class="disc-chip"><i class="fa-solid fa-brain"></i> AI/ML Fundamentals</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== PROJECTS SHOWCASE SECTION ==================== -->
+    <section id="portfolio" class="section portfolio-section">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-tag">FEATURED PROJECTS</span>
+          <h2 class="section-title">Engineering Portfolio</h2>
+          <p class="section-subtitle">Full-stack MERN applications, luxury e-commerce interfaces, and dynamic admin
+            systems.</p>
+        </div>
+
+        <!-- Filter Controls -->
+        <div class="filter-controls" id="filter-controls">
+          <button class="filter-btn active" data-filter="all" id="filter-all">
+            <i class="fa-solid fa-border-all"></i> All Projects
+          </button>
+          <button class="filter-btn" data-filter="fullstack" id="filter-fullstack">
+            <i class="fa-solid fa-layer-group"></i> Full-Stack MERN
+          </button>
+          <button class="filter-btn" data-filter="frontend" id="filter-frontend">
+            <i class="fa-solid fa-laptop-code"></i> Frontend &amp; UI
+          </button>
+          <button class="filter-btn" data-filter="admin" id="filter-admin">
+            <i class="fa-solid fa-gauge-high"></i> Admin Dashboards
+          </button>
+        </div>
+
+        <!-- Projects Grid -->
+        <div class="portfolio-grid" id="portfolio-grid">
+
+          <!-- Project 1: Talking Threads -->
+          <article class="project-card" data-category="frontend" id="project-card-talkingthreads">
+            <div class="project-media-wrap">
+              <img src="assets/talking-threads.svg"
+                alt="Talking Threads Luxury Fashion E-commerce Website Preview" class="project-img">
+              <div class="project-overlay">
+                <span class="overlay-tag">Luxury E-Commerce UI</span>
+                <h3 class="overlay-title">Talking Threads</h3>
+                <p class="overlay-desc">Responsive luxury fashion e-commerce website focused on modern UI design,
+                  product presentation, and collection browsing.</p>
+                <div class="overlay-tools">
+                  <span>Modern UI</span>
+                  <span>Responsive Design</span>
+                  <span>E-Commerce</span>
+                </div>
+                <div class="overlay-actions-row">
+                  <button class="btn btn-sm btn-light open-lightbox-btn" data-src="assets/talking-threads.svg"
+                    data-title="Talking Threads – Luxury Fashion E-commerce Website"
+                    data-category="Frontend & Luxury E-Commerce (March 2026)"
+                    data-desc="Developed and enhanced a responsive luxury fashion e-commerce website, focusing on modern UI design, intuitive navigation, and an engaging user experience. Worked on product presentation, collection browsing, and responsive layouts to improve website usability across devices."
+                    data-link="https://github.com/Deorasangam" data-link-label="View Project (Talkingthread)"
+                    id="btn-view-talkingthreads">
+                    <i class="fa-solid fa-expand"></i> View Details
+                  </button>
+                  <a href="https://github.com/Deorasangam" target="_blank" rel="noopener noreferrer"
+                    class="btn btn-sm btn-primary project-ext-link">
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i> Talkingthread
+                  </a>
+                </div>
+              </div>
+            </div>
+            <div class="project-info">
+              <div class="project-meta">
+                <span class="cat-badge event-badge">Luxury E-Commerce</span>
+                <span class="project-year">March 2026</span>
+              </div>
+              <h3 class="project-card-title">Talking Threads – Luxury Fashion Website</h3>
+              <p class="project-snippet">Responsive luxury fashion storefront with modern UI, intuitive navigation,
+                refined product presentation, and collection browsing across devices.</p>
+              <div class="project-card-footer">
+                <span class="tech-mini-tag">Responsive UI</span>
+                <span class="tech-mini-tag">Collection UX</span>
+                <a href="https://github.com/Deorasangam" target="_blank" rel="noopener noreferrer"
+                  class="card-link-inline">
+                  <i class="fa-solid fa-link"></i> Project Link
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2: Tour and Travel Website -->
+          <article class="project-card" data-category="fullstack admin" id="project-card-tourtravel">
+            <div class="project-media-wrap">
+              <img src="assets/tour-travel.svg"
+                alt="Tour and Travel MERN Web Application Preview" class="project-img">
+              <div class="project-overlay">
+                <span class="overlay-tag">MERN Stack &amp; Dynamic CMS</span>
+                <h3 class="overlay-title">Tour and Travel Website</h3>
+                <p class="overlay-desc">Responsive MERN web app featuring a dynamic page creation system in the admin
+                  panel to create, edit, and update pages.</p>
+                <div class="overlay-tools">
+                  <span>React.js</span>
+                  <span>Node &amp; Express</span>
+                  <span>MongoDB</span>
+                  <span>Tailwind CSS</span>
+                </div>
+                <div class="overlay-actions-row">
+                  <button class="btn btn-sm btn-light open-lightbox-btn" data-src="assets/tour-travel.svg"
+                    data-title="Tour and Travel Website – Dynamic Admin CMS"
+                    data-category="Full-Stack MERN Application"
+                    data-desc="Implemented a dynamic page creation feature in the admin panel, allowing administrators to create, edit, and update website pages dynamically. Developed a responsive tour and travel web application using React.js, Node.js, Express.js, MongoDB, and Tailwind CSS."
+                    data-link="https://github.com/Deorasangam" data-link-label="View on GitHub"
+                    id="btn-view-tourtravel">
+                    <i class="fa-solid fa-expand"></i> View Details
+                  </button>
+                  <a href="https://github.com/Deorasangam" target="_blank" rel="noopener noreferrer"
+                    class="btn btn-sm btn-primary project-ext-link">
+                    <i class="fa-brands fa-github"></i> GitHub
+                  </a>
+                </div>
+              </div>
+            </div>
+            <div class="project-info">
+              <div class="project-meta">
+                <span class="cat-badge poster-badge">MERN + Admin CMS</span>
+                <span class="project-year">Full-Stack</span>
+              </div>
+              <h3 class="project-card-title">Tour and Travel Website</h3>
+              <p class="project-snippet">Responsive tour &amp; travel platform built with React.js, Node.js, Express.js,
+                MongoDB, and Tailwind CSS featuring dynamic admin page creation.</p>
+              <div class="project-card-footer">
+                <span class="tech-mini-tag">React &amp; Tailwind</span>
+                <span class="tech-mini-tag">Node / MongoDB</span>
+                <a href="https://github.com/Deorasangam" target="_blank" rel="noopener noreferrer"
+                  class="card-link-inline">
+                  <i class="fa-brands fa-github"></i> GitHub
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3: Rental Website (Rental-ease) -->
+          <article class="project-card" data-category="fullstack admin" id="project-card-rentalease">
+            <div class="project-media-wrap">
+              <img src="assets/rental-ease.svg"
+                alt="Rental-ease Full-Stack Property Rental Application Preview" class="project-img">
+              <div class="project-overlay">
+                <span class="overlay-tag">Property Rental Platform</span>
+                <h3 class="overlay-title">Rental-ease Website</h3>
+                <p class="overlay-desc">Full-stack property rental application with owner listings, search &amp; booking
+                  inquiries, and admin management dashboards.</p>
+                <div class="overlay-tools">
+                  <span>MERN Stack</span>
+                  <span>Admin Panels</span>
+                  <span>Booking Inquiries</span>
+                </div>
+                <div class="overlay-actions-row">
+                  <button class="btn btn-sm btn-light open-lightbox-btn" data-src="assets/rental-ease.svg"
+                    data-title="Rental Website (Rental-ease)"
+                    data-category="Full-Stack Property Platform (Jan 2025)"
+                    data-desc="Developed a full-stack rental web application where property owners can list, edit, and manage their properties, and users can search, view details, and send booking or rental inquiries. Built admin dashboards and panels to manage users, properties, and application configurations."
+                    data-link="https://github.com/Deorasangam" data-link-label="View Project (Rental-ease)"
+                    id="btn-view-rentalease">
+                    <i class="fa-solid fa-expand"></i> View Details
+                  </button>
+                  <a href="https://github.com/Deorasangam" target="_blank" rel="noopener noreferrer"
+                    class="btn btn-sm btn-primary project-ext-link">
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i> Rental-ease
+                  </a>
+                </div>
+              </div>
+            </div>
+            <div class="project-info">
+              <div class="project-meta">
+                <span class="cat-badge pack-badge">Full-Stack &amp; Admin</span>
+                <span class="project-year">Jan 2025</span>
+              </div>
+              <h3 class="project-card-title">Rental Website (Rental-ease)</h3>
+              <p class="project-snippet">End-to-end rental platform enabling owner property management, user search &amp;
+                booking inquiries, and full admin configuration panels.</p>
+              <div class="project-card-footer">
+                <span class="tech-mini-tag">Owner &amp; User Flows</span>
+                <span class="tech-mini-tag">Admin Panels</span>
+                <a href="https://github.com/Deorasangam" target="_blank" rel="noopener noreferrer"
+                  class="card-link-inline">
+                  <i class="fa-solid fa-link"></i> Rental-ease
+                </a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== EDUCATION & JOURNEY ==================== -->
+    <section id="education" class="section education-section">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-tag">ACADEMIC BACKGROUND</span>
+          <h2 class="section-title">Education &amp; Qualifications</h2>
+          <p class="section-subtitle">Strong academic track record combining computer applications with AI &amp; Machine
+            Learning specialization.</p>
+        </div>
+
+        <div class="timeline-container">
+
+          <!-- Step 1: MCA -->
+          <div class="timeline-card active-card">
+            <div class="timeline-badge">
+              <i class="fa-solid fa-graduation-cap"></i>
+            </div>
+            <div class="timeline-content">
+              <div class="timeline-period-badge">Current • Percentage: 85%</div>
+              <h3 class="degree-title">Master of Computer Applications (MCA)</h3>
+              <h4 class="institution-name">JECRC University</h4>
+              <p class="timeline-desc">
+                Specializing in Artificial Intelligence and Machine Learning while building production-grade full-stack
+                web applications on the MERN stack, RESTful APIs, relational/NoSQL databases, and scalable systems.
+              </p>
+              <div class="timeline-tags">
+                <span>AI &amp; Machine Learning</span>
+                <span>85% Aggregate</span>
+                <span>MERN Stack</span>
+                <span>System Design</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Step 2: BCA -->
+          <div class="timeline-card">
+            <div class="timeline-badge">
+              <i class="fa-solid fa-building-columns"></i>
+            </div>
+            <div class="timeline-content">
+              <div class="timeline-period-badge">Undergraduate • Percentage: 73%</div>
+              <h3 class="degree-title">Bachelor of Computer Applications (BCA)</h3>
+              <h4 class="institution-name">Lucky Institute of Professional Studies</h4>
+              <p class="timeline-desc">
+                Developed strong foundations in computer programming (C++, Java, Python, JavaScript), Data Structures and
+                Algorithms (DSA), database management systems (SQL), and web application engineering.
+              </p>
+              <div class="timeline-tags">
+                <span>73% Aggregate</span>
+                <span>Data Structures &amp; Algorithms</span>
+                <span>C++ / Java / Python</span>
+                <span>Database Management</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== RESUME SHOWCASE SECTION ==================== -->
+    <section id="resume" class="section resume-section">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-tag">CURRICULUM VITAE</span>
+          <h2 class="section-title">Resume &amp; Professional Profile</h2>
+          <p class="section-subtitle">Explore Sangam Deora's resume in both Modern Visual and Minimalist ATS-Friendly
+            presentations.</p>
+        </div>
+
+        <div class="resume-tabs-wrap">
+          <div class="resume-tab-buttons">
+            <button class="resume-tab-btn active" data-resume="creative" id="tab-creative-cv">
+              <i class="fa-solid fa-code"></i> Creative Developer Resume
+            </button>
+            <button class="resume-tab-btn" data-resume="minimalist" id="tab-minimalist-cv">
+              <i class="fa-solid fa-align-left"></i> Minimalist Corporate CV
+            </button>
+          </div>
+
+          <!-- Creative Developer Resume View -->
+          <div class="resume-view active" id="view-creative">
+            <div class="resume-card-box">
+              <div class="resume-preview-header">
+                <div>
+                  <h4 class="preview-title">Creative Software Developer CV</h4>
+                  <p class="preview-sub">Dark glassmorphic layout highlighting MERN stack, AI/ML specialization &amp;
+                    full-stack projects</p>
+                </div>
+                <div class="preview-actions">
+                  <button type="button" class="btn btn-sm btn-primary print-cv-btn" id="btn-print-creative-cv">
+                    <i class="fa-solid fa-print"></i> Print / Save PDF
+                  </button>
+                </div>
+              </div>
+
+              <div class="resume-render-wrap">
+                <div class="cv-sheet cv-creative-sheet">
+                  <div class="cv-creative-top">
+                    <div class="cv-creative-id">
+                      <div class="cv-monogram">SD</div>
+                      <div>
+                        <h3>SANGAM DEORA</h3>
+                        <p class="cv-creative-role">Full-Stack MERN &amp; AI/ML Software Developer</p>
+                      </div>
+                    </div>
+                    <div class="cv-creative-contacts">
+                      <span><i class="fa-solid fa-envelope"></i> sangamdeora622@gmail.com</span>
+                      <span><i class="fa-solid fa-phone"></i> +91-9079291659</span>
+                      <span><i class="fa-solid fa-location-dot"></i> Jaipur, Rajasthan</span>
+                      <span><i class="fa-brands fa-github"></i> github.com/Deorasangam</span>
+                      <span><i class="fa-brands fa-linkedin"></i> linkedin.com/in/sangam-deora</span>
+                    </div>
+                  </div>
+
+                  <div class="cv-creative-grid">
+                    <div class="cv-creative-left">
+                      <div class="cv-block">
+                        <h5><i class="fa-solid fa-user-astronaut"></i> Summary</h5>
+                        <p>
+                          MCA student specializing in Artificial Intelligence and Machine Learning, with hands-on
+                          experience building full-stack web applications on the MERN stack. Skilled in RESTful API
+                          design, database management, clean coding practices and scalable system design. Seeking a
+                          Software Developer or Full-Stack Developer role.
+                        </p>
+                      </div>
+
+                      <div class="cv-block">
+                        <h5><i class="fa-solid fa-microchip"></i> Technical Skills</h5>
+                        <ul class="cv-skill-list">
+                          <li><strong>Languages:</strong> C++, Java, JavaScript, Python</li>
+                          <li><strong>Frontend:</strong> HTML5, React.js, Tailwind CSS</li>
+                          <li><strong>Backend:</strong> Node.js, Express.js, RESTful APIs</li>
+                          <li><strong>Databases:</strong> MongoDB, SQL, PostgreSQL</li>
+                          <li><strong>Tools:</strong> Git, GitHub, Postman</li>
+                          <li><strong>Core:</strong> Data Structures &amp; Algorithms (DSA), AI/ML fundamentals</li>
+                        </ul>
+                      </div>
+
+                      <div class="cv-block">
+                        <h5><i class="fa-solid fa-graduation-cap"></i> Education</h5>
+                        <div class="cv-edu-item">
+                          <strong>Master of Computer Applications</strong>
+                          <span>JECRC University • Percentage: 85%</span>
+                        </div>
+                        <div class="cv-edu-item">
+                          <strong>Bachelor of Computer Applications</strong>
+                          <span>Lucky Institute of Professional Studies • Percentage: 73%</span>
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="cv-creative-right">
+                      <div class="cv-block">
+                        <h5><i class="fa-solid fa-rocket"></i> Key Projects</h5>
+
+                        <div class="cv-proj-item">
+                          <div class="cv-proj-head">
+                            <strong>Talking Threads – Luxury Fashion E-commerce Website</strong>
+                            <span>March 2026</span>
+                          </div>
+                          <ul>
+                            <li>Developed and enhanced a responsive luxury fashion e-commerce website, focusing on
+                              modern UI design, intuitive navigation, and an engaging user experience.</li>
+                            <li>Worked on product presentation, collection browsing, and responsive layouts to improve
+                              website usability across devices. <em>(Talkingthread)</em></li>
+                          </ul>
+                        </div>
+
+                        <div class="cv-proj-item">
+                          <div class="cv-proj-head">
+                            <strong>Tour and Travel Website</strong>
+                            <span>MERN Stack</span>
+                          </div>
+                          <ul>
+                            <li>Implemented a dynamic page creation feature in the admin panel, allowing administrators
+                              to create, edit, and update website pages.</li>
+                            <li>Developed a responsive tour and travel web application using React.js, Node.js,
+                              Express.js, MongoDB, and Tailwind CSS. <em>(GitHub)</em></li>
+                          </ul>
+                        </div>
+
+                        <div class="cv-proj-item">
+                          <div class="cv-proj-head">
+                            <strong>Rental Website (Rental-ease)</strong>
+                            <span>Jan 2025</span>
+                          </div>
+                          <ul>
+                            <li>Developed a full-stack rental web application where property owners can list, edit, and
+                              manage their properties, and users can search, view details, and send booking or rental
+                              inquiries.</li>
+                            <li>Built admin dashboards and panels to manage users, properties, and application
+                              configurations. <em>(Rental-ease)</em></li>
+                          </ul>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Minimalist Corporate CV View (Exact Resume Format) -->
+          <div class="resume-view" id="view-minimalist">
+            <div class="resume-card-box">
+              <div class="resume-preview-header">
+                <div>
+                  <h4 class="preview-title">Minimalist ATS-Friendly CV</h4>
+                  <p class="preview-sub">Clean executive format matching your official PDF resume structure</p>
+                </div>
+                <div class="preview-actions">
+                  <button type="button" class="btn btn-sm btn-primary print-cv-btn" id="btn-print-minimalist-cv">
+                    <i class="fa-solid fa-print"></i> Print / Save PDF
+                  </button>
+                </div>
+              </div>
+
+              <div class="resume-render-wrap">
+                <div class="cv-sheet cv-minimalist-sheet">
+                  <div class="ats-header">
+                    <h3>SANGAM DEORA</h3>
+                    <p class="ats-contact-line">
+                      &#9632; <a href="mailto:sangamdeora622@gmail.com">sangamdeora622@gmail.com</a> |
+                      &#9632; <a href="https://www.linkedin.com/in/sangam-deora" target="_blank"
+                        rel="noopener noreferrer">linkedin.com/in/sangam-deora</a> |
+                      &#9632; <a href="https://github.com/Deorasangam" target="_blank"
+                        rel="noopener noreferrer">github.com/Deorasangam</a> |
+                      &#9632; Jaipur, Rajasthan, &#9632; +91-9079291659
+                    </p>
+                  </div>
+
+                  <div class="ats-section">
+                    <h4>SUMMARY</h4>
+                    <p>
+                      MCA student specializing in Artificial Intelligence and Machine Learning, with hands-on experience
+                      building full-stack web applications on the MERN stack. Skilled in RESTful API design, database
+                      management, clean coding practices and scalable system design. Seeking a Software Developer or
+                      Full-Stack Developer role.
+                    </p>
+                  </div>
+
+                  <div class="ats-section">
+                    <h4>Technical Skills</h4>
+                    <ul>
+                      <li><strong>Programming Languages:</strong> C++, Java, JavaScript, Python</li>
+                      <li><strong>Frontend:</strong> HTML5, React.js, Tailwind CSS</li>
+                      <li><strong>Backend:</strong> Node.js, Express.js, RESTful APIs</li>
+                      <li><strong>Databases:</strong> MongoDB, SQL, PostgreSQL</li>
+                      <li><strong>Tools:</strong> Git, GitHub, Postman</li>
+                      <li><strong>Core Concepts:</strong> Data Structures and Algorithms (DSA), AI/ML fundamentals</li>
+                    </ul>
+                  </div>
+
+                  <div class="ats-section">
+                    <h4>PROJECTS</h4>
+
+                    <div class="ats-proj">
+                      <p class="ats-proj-title">&#9632; Talking Threads – Luxury Fashion E-commerce Website (March
+                        2026)</p>
+                      <ul>
+                        <li>Developed and enhanced a responsive luxury fashion e-commerce website, focusing on modern UI
+                          design, intuitive navigation, and an engaging user experience.</li>
+                        <li>Worked on product presentation, collection browsing, and responsive layouts to improve
+                          website usability across devices. <strong>Project Link :</strong> (<a
+                            href="https://github.com/Deorasangam" target="_blank"
+                            rel="noopener noreferrer">Talkingthread</a>)</li>
+                      </ul>
+                    </div>
+
+                    <div class="ats-proj">
+                      <p class="ats-proj-title">&#9632; Tour and Travel Website</p>
+                      <ul>
+                        <li>Implemented a dynamic page creation feature in the admin panel, allowing administrators to
+                          create, edit, and update website pages.</li>
+                        <li>Developed a responsive tour and travel web application using React.js, Node.js, Express.js,
+                          MongoDB, and Tailwind CSS. (<a href="https://github.com/Deorasangam" target="_blank"
+                            rel="noopener noreferrer">GitHub</a>)</li>
+                      </ul>
+                    </div>
+
+                    <div class="ats-proj">
+                      <p class="ats-proj-title">&#9632; Rental Website (Jan 2025)</p>
+                      <ul>
+                        <li>Developed a full-stack rental web application where property owners can list, edit, and
+                          manage their properties, and users can search, view details, and send booking or rental
+                          inquiries.</li>
+                        <li>Built admin dashboards and panels to manage users, properties, and application
+                          configurations. <strong>Project link :</strong> (<a href="https://github.com/Deorasangam"
+                            target="_blank" rel="noopener noreferrer">Rental-ease</a>)</li>
+                      </ul>
+                    </div>
+                  </div>
+
+                  <div class="ats-section">
+                    <h4>EDUCATION</h4>
+                    <p><strong>Master of Computer Applications (JECRC University)</strong><br>Percentage - 85%</p>
+                    <p style="margin-top: 0.5rem;"><strong>Bachelor of Computer Applications (Lucky Institute of
+                        Professional Studies)</strong><br>Percentage - 73%</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CONTACT SECTION ==================== -->
+    <section id="contact" class="section contact-section">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-tag">GET IN TOUCH</span>
+          <h2 class="section-title">Let’s Build Something Great</h2>
+          <p class="section-subtitle">Reach out directly via Phone, WhatsApp, Email, LinkedIn, or GitHub to discuss
+            software roles or full-stack projects.</p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Left: Prominent Direct Contact Channels -->
+          <div class="contact-cards-col">
+
+            <!-- Phone Card -->
+            <div class="direct-card" id="contact-phone-card">
+              <div class="direct-icon-wrap phone-icon">
+                <i class="fa-solid fa-phone"></i>
+              </div>
+              <div class="direct-info">
+                <span class="direct-label">Phone &amp; Call</span>
+                <a href="tel:+919079291659" class="direct-val" id="link-direct-phone">+91 9079291659</a>
+                <p class="direct-hint">Direct line • Jaipur, Rajasthan, India</p>
+              </div>
+              <div class="direct-actions">
+                <a href="tel:+919079291659" class="action-btn call-btn" title="Call Now">
+                  <i class="fa-solid fa-phone"></i>
+                </a>
+                <button class="action-btn copy-contact-btn" data-clipboard="+91 9079291659" data-type="Phone number"
+                  title="Copy Phone Number" id="copy-phone-btn">
+                  <i class="fa-regular fa-copy"></i>
+                </button>
+              </div>
+            </div>
+
+            <!-- WhatsApp Card -->
+            <div class="direct-card" id="contact-whatsapp-card">
+              <div class="direct-icon-wrap wa-icon">
+                <i class="fa-brands fa-whatsapp"></i>
+              </div>
+              <div class="direct-info">
+                <span class="direct-label">WhatsApp Instant Chat</span>
+                <a href="https://wa.me/919079291659?text=Hi%20Sangam,%20I%20saw%20your%20developer%20portfolio%20and%20would%20like%20to%20connect!"
+                  target="_blank" rel="noopener noreferrer" class="direct-val" id="link-direct-whatsapp">+91
+                  9079291659</a>
+                <p class="direct-hint">Quick response for interviews &amp; project collaborations</p>
+              </div>
+              <div class="direct-actions">
+                <a href="https://wa.me/919079291659?text=Hi%20Sangam,%20I%20saw%20your%20developer%20portfolio%20and%20would%20like%20to%20connect!"
+                  target="_blank" rel="noopener noreferrer" class="action-btn wa-chat-btn" title="Open WhatsApp Chat">
+                  <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </a>
+              </div>
+            </div>
+
+            <!-- Email Card -->
+            <div class="direct-card" id="contact-email-card">
+              <div class="direct-icon-wrap email-icon">
+                <i class="fa-solid fa-envelope"></i>
+              </div>
+              <div class="direct-info">
+                <span class="direct-label">Email Address</span>
+                <a href="mailto:sangamdeora622@gmail.com" class="direct-val"
+                  id="link-direct-email">sangamdeora622@gmail.com</a>
+                <p class="direct-hint">For Software Developer / Full-Stack opportunities &amp; inquiries</p>
+              </div>
+              <div class="direct-actions">
+                <a href="mailto:sangamdeora622@gmail.com" class="action-btn email-btn" title="Compose Email">
+                  <i class="fa-solid fa-envelope-open-text"></i>
+                </a>
+                <button class="action-btn copy-contact-btn" data-clipboard="sangamdeora622@gmail.com"
+                  data-type="Email address" title="Copy Email" id="copy-email-btn">
+                  <i class="fa-regular fa-copy"></i>
+                </button>
+              </div>
+            </div>
+
+            <!-- Location & Social Links Card -->
+            <div class="direct-card" id="contact-location-card">
+              <div class="direct-icon-wrap loc-icon">
+                <i class="fa-solid fa-map-location-dot"></i>
+              </div>
+              <div class="direct-info">
+                <span class="direct-label">Location &amp; Web Presence</span>
+                <span class="direct-val">Jaipur, Rajasthan, India</span>
+                <div class="social-mini-links">
+                  <a href="https://github.com/Deorasangam" target="_blank" rel="noopener noreferrer"
+                    class="web-link">GitHub</a>
+                  <span>•</span>
+                  <a href="https://www.linkedin.com/in/sangam-deora" target="_blank" rel="noopener noreferrer"
+                    class="web-link">LinkedIn</a>
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Right: Interactive Quick Message Form -->
+          <div class="contact-form-wrap">
+            <div class="form-card">
+              <h3 class="form-heading">Send a Quick Message</h3>
+              <p class="form-subtext">Fill in your details below and choose to send via direct email or instant
+                WhatsApp!</p>
+
+              <form id="contact-form" class="contact-form" novalidate>
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="form-name">Your Name <span class="req">*</span></label>
+                    <input type="text" id="form-name" name="name" class="form-input" placeholder="e.g. Ananya Verma"
+                      required>
+                  </div>
+                  <div class="form-group">
+                    <label for="form-email">Your Email <span class="req">*</span></label>
+                    <input type="email" id="form-email" name="email" class="form-input"
+                      placeholder="e.g. ananya@company.com" required>
+                  </div>
+                </div>
+
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="form-phone">Your Phone / WhatsApp</label>
+                    <input type="tel" id="form-phone" name="phone" class="form-input" placeholder="+91 98765 43210">
+                  </div>
+                  <div class="form-group">
+                    <label for="form-project">Inquiry Type <span class="req">*</span></label>
+                    <select id="form-project" name="project" class="form-select" required>
+                      <option value="" disabled selected>Select an option...</option>
+                      <option value="Software Developer / Full-Time Role">Software Developer / Full-Time Role</option>
+                      <option value="Full-Stack MERN Application">Full-Stack MERN Application</option>
+                      <option value="Frontend / React.js & Tailwind UI">Frontend / React.js &amp; Tailwind UI</option>
+                      <option value="Backend & RESTful API Development">Backend &amp; RESTful API Development</option>
+                      <option value="AI / ML & Python Collaboration">AI / ML &amp; Python Collaboration</option>
+                      <option value="Other Inquiry">Other Inquiry</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div class="form-group">
+                  <label for="form-message">Message / Opportunity Details <span class="req">*</span></label>
+                  <textarea id="form-message" name="message" rows="4" class="form-textarea"
+                    placeholder="Tell me about the role, project scope, or timeline..." required></textarea>
+                </div>
+
+                <div class="form-buttons-row">
+                  <button type="submit" class="btn btn-primary btn-submit" id="submit-form-btn">
+                    <i class="fa-solid fa-paper-plane"></i>
+                    <span>Send via Email</span>
+                  </button>
+                  <button type="button" class="btn btn-whatsapp btn-submit" id="send-wa-form-btn">
+                    <i class="fa-brands fa-whatsapp"></i>
+                    <span>Send on WhatsApp</span>
+                  </button>
+                </div>
+
+                <div class="form-feedback" id="form-feedback"></div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo">
+          <span class="logo-rd">SD</span>
+          <span class="footer-name">SANGAM DEORA</span>
+        </div>
+        <p class="footer-motto">“Clean Code, Scalable Systems, Real Impact”</p>
+        <p class="footer-desc">
+          MCA (AI &amp; ML) student and Full-Stack MERN Developer based in Jaipur, Rajasthan, India.
+        </p>
+      </div>
+
+      <div class="footer-links-col">
+        <h4 class="footer-col-title">Navigation</h4>
+        <ul class="footer-links">
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#about">About Me</a></li>
+          <li><a href="#skills">Technical Skills</a></li>
+          <li><a href="#portfolio">Projects</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#resume">Resume</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-contact-col">
+        <h4 class="footer-col-title">Direct Contacts</h4>
+        <ul class="footer-contact-list">
+          <li>
+            <i class="fa-solid fa-phone"></i>
+            <a href="tel:+919079291659">+91-9079291659</a>
+          </li>
+          <li>
+            <i class="fa-solid fa-envelope"></i>
+            <a href="mailto:sangamdeora622@gmail.com">sangamdeora622@gmail.com</a>
+          </li>
+          <li>
+            <i class="fa-brands fa-github"></i>
+            <a href="https://github.com/Deorasangam" target="_blank" rel="noopener noreferrer">github.com/Deorasangam</a>
+          </li>
+          <li>
+            <i class="fa-brands fa-linkedin"></i>
+            <a href="https://www.linkedin.com/in/sangam-deora" target="_blank"
+              rel="noopener noreferrer">linkedin.com/in/sangam-deora</a>
+          </li>
+          <li>
+            <i class="fa-solid fa-location-dot"></i>
+            <span>Jaipur, Rajasthan, India</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container bottom-wrap">
+        <p class="copy-text">
+          &copy; <span id="current-year">2026</span> Sangam Deora. All rights reserved.
+        </p>
+        <a href="#hero" class="back-to-top" id="back-to-top" aria-label="Back to top">
+          <span>Back to Top</span>
+          <i class="fa-solid fa-arrow-up"></i>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== LIGHTBOX MODAL ==================== -->
+  <div class="lightbox-modal" id="lightbox-modal" aria-hidden="true" role="dialog">
+    <div class="lightbox-backdrop" id="lightbox-backdrop"></div>
+    <div class="lightbox-content-wrap">
+      <button class="lightbox-close" id="lightbox-close" aria-label="Close modal">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+      <div class="lightbox-body">
+        <div class="lightbox-media">
+          <img src="" alt="" class="lightbox-img" id="lightbox-img">
+        </div>
+        <div class="lightbox-details">
+          <span class="lightbox-cat" id="lightbox-cat">Category</span>
+          <h3 class="lightbox-title" id="lightbox-title">Project Title</h3>
+          <p class="lightbox-desc" id="lightbox-desc">Detailed project description goes here.</p>
+          <div class="lightbox-actions">
+            <a href="https://github.com/Deorasangam" target="_blank" rel="noopener noreferrer"
+              class="btn btn-sm btn-primary" id="lightbox-link-btn">
+              <i class="fa-solid fa-arrow-up-right-from-square"></i> <span>Open Project Link</span>
+            </a>
+            <a href="https://wa.me/919079291659?text=Hi%20Sangam,%20I%20checked%20out%20your%20project!" target="_blank"
+              rel="noopener noreferrer" class="btn btn-sm btn-whatsapp" id="lightbox-wa-btn">
+              <i class="fa-brands fa-whatsapp"></i> Discuss on WhatsApp
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast-notification" id="toast-notification">
+    <i class="fa-solid fa-circle-check toast-icon"></i>
+    <span class="toast-msg" id="toast-msg">Copied to clipboard!</span>
+  </div>
+
+  <!-- Main JavaScript Logic -->
+  <script src="script.js?v=1.0"></script>
+</body>
+
+</html>
