@@ -1449,6 +1449,7 @@ h1, h2, h3, h4, .brand-name {
 .poster-badge { background: rgba(0, 229, 255, 0.15); color: var(--accent-cyan); }
 .event-badge { background: rgba(255, 183, 3, 0.15); color: var(--accent-amber); }
 .pack-badge { background: rgba(16, 185, 129, 0.15); color: #10b981; }
+.uiux-badge { background: rgba(168, 85, 247, 0.18); color: #d896ff; }
 
 .project-year {
   font-family: var(--font-mono);

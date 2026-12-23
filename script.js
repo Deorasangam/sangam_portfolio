@@ -190,7 +190,15 @@ document.addEventListener('DOMContentLoaded', () => {
     lightboxDesc.textContent = description;
 
     if (lightboxLinkBtn) {
-      lightboxLinkBtn.href = link || 'https://github.com/Deorasangam';
+      const targetLink = link || 'https://github.com/Deorasangam';
+      lightboxLinkBtn.href = targetLink;
+      if (targetLink.startsWith('#')) {
+        lightboxLinkBtn.removeAttribute('target');
+        lightboxLinkBtn.removeAttribute('rel');
+      } else {
+        lightboxLinkBtn.setAttribute('target', '_blank');
+        lightboxLinkBtn.setAttribute('rel', 'noopener noreferrer');
+      }
       const labelSpan = lightboxLinkBtn.querySelector('span');
       if (labelSpan) {
         labelSpan.textContent = linkLabel || 'Open Project Link';
@@ -239,6 +247,13 @@ document.addEventListener('DOMContentLoaded', () => {
 
   if (lightboxClose) lightboxClose.addEventListener('click', closeLightbox);
   if (lightboxBackdrop) lightboxBackdrop.addEventListener('click', closeLightbox);
+  if (lightboxLinkBtn) {
+    lightboxLinkBtn.addEventListener('click', () => {
+      if ((lightboxLinkBtn.getAttribute('href') || '').startsWith('#')) {
+        closeLightbox();
+      }
+    });
+  }
 
   document.addEventListener('keydown', (e) => {
     if (e.key === 'Escape' && lightboxModal && lightboxModal.classList.contains('active')) {
