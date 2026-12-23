@@ -865,6 +865,14 @@ h1, h2, h3, h4, .brand-name {
 }
 .badge-tw .tech-icon-text { background: #082f49; color: #38bdf8; }
 
+.badge-figma {
+  top: 41%;
+  left: -26px;
+  border-color: rgba(242, 78, 30, 0.5);
+  animation: floatBob 5.6s infinite ease-in-out 0.8s;
+}
+.badge-figma .tech-icon-text { background: #2d1216; color: #ff7262; }
+
 @keyframes floatBob {
   0% { transform: translateY(0); }
   50% { transform: translateY(-8px); }
@@ -1183,6 +1191,7 @@ h1, h2, h3, h4, .brand-name {
 .db-bg { background: #331f00; color: #ffb703; border: 1px solid #ffb703; }
 .lang-bg { background: #1a0033; color: #ea77ff; border: 1px solid #ea77ff; }
 .core-bg { background: #26004d; color: #d896ff; border: 1px solid #d896ff; }
+.figma-bg { background: #2d1216; color: #ff7262; border: 1px solid #ff7262; }
 .spec-bg { background: rgba(0, 229, 255, 0.15); color: var(--accent-cyan); border: 1px solid var(--accent-cyan); }
 
 .sw-title {
@@ -1227,6 +1236,11 @@ h1, h2, h3, h4, .brand-name {
 .db-fill { background: linear-gradient(90deg, #ff6600, #ffb703); box-shadow: 0 0 10px rgba(255, 183, 3, 0.5); }
 .pr-fill { background: linear-gradient(90deg, #b800e6, #ea77ff); box-shadow: 0 0 10px rgba(234, 119, 255, 0.5); }
 .ae-fill { background: linear-gradient(90deg, #7b00ff, #d896ff); box-shadow: 0 0 10px rgba(216, 150, 255, 0.5); }
+.figma-fill { background: linear-gradient(90deg, #f24e1e, #a259ff); box-shadow: 0 0 10px rgba(242, 78, 30, 0.45); }
+
+.spec-card {
+  grid-column: 1 / -1;
+}
 
 .sw-features {
   list-style: none;

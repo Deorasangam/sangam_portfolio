@@ -28,7 +28,7 @@
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 
   <!-- Main Stylesheet -->
-  <link rel="stylesheet" href="style.css?v=1.1">
+  <link rel="stylesheet" href="style.css?v=1.2">
 </head>
 
 <body>
@@ -227,6 +227,11 @@
               <div class="floating-badge badge-tw" title="Tailwind CSS">
                 <span class="tech-icon-text"><i class="fa-solid fa-wind"></i></span>
                 <span class="badge-label">Tailwind</span>
+              </div>
+
+              <div class="floating-badge badge-figma" title="Figma & UI/UX Design">
+                <span class="tech-icon-text"><i class="fa-brands fa-figma"></i></span>
+                <span class="badge-label">Figma</span>
               </div>
 
               <!-- Location Tag -->
@@ -482,6 +487,27 @@
             </ul>
           </div>
 
+          <!-- Figma & UI/UX Design -->
+          <div class="software-card" data-skill="90">
+            <div class="card-head">
+              <div class="adobe-logo figma-bg"><i class="fa-brands fa-figma"></i></div>
+              <div class="sw-title">
+                <h3>Figma &amp; UI/UX Design</h3>
+                <span class="sw-tag">Figma • Prototyping • Design Systems</span>
+              </div>
+              <div class="sw-pct">90%</div>
+            </div>
+            <div class="meter-track">
+              <div class="meter-fill figma-fill" style="width: 90%;"></div>
+            </div>
+            <ul class="sw-features">
+              <li><i class="fa-solid fa-angle-right"></i> Wireframing, User Flows &amp; Interactive Prototypes in Figma</li>
+              <li><i class="fa-solid fa-angle-right"></i> Component Libraries, Auto Layout &amp; Design Systems</li>
+              <li><i class="fa-solid fa-angle-right"></i> Visual Hierarchy, Typography &amp; Editorial Grids</li>
+              <li><i class="fa-solid fa-angle-right"></i> Brand Identity, Brochure &amp; 3D Packaging Design</li>
+            </ul>
+          </div>
+
           <!-- Tools & Specializations Card -->
           <div class="software-card spec-card">
             <div class="card-head">
@@ -514,8 +540,8 @@
         <div class="section-header text-center">
           <span class="section-tag">FEATURED PROJECTS</span>
           <h2 class="section-title">Engineering &amp; UI/UX Portfolio</h2>
-          <p class="section-subtitle">Full-stack MERN applications, interactive UI/UX case studies, and visual &amp;
-            brand design projects.</p>
+          <p class="section-subtitle">Full-stack MERN applications, luxury e-commerce interfaces, and UI/UX &amp;
+            visual design projects.</p>
         </div>
 
         <!-- Filter Controls -->
@@ -691,105 +717,7 @@
             </div>
           </article>
 
-          <!-- Project 4: FinPulse Mobile Banking UI/UX Case Study -->
-          <article class="project-card" data-category="uiux frontend" id="project-card-finpulse">
-            <div class="project-media-wrap">
-              <img src="assets/finpulse-uiux.svg"
-                alt="FinPulse Mobile Banking and Expense Tracking UI/UX Case Study Preview" class="project-img">
-              <div class="project-overlay">
-                <span class="overlay-tag">Mobile App UI/UX Case Study</span>
-                <h3 class="overlay-title">FinPulse – Mobile Banking UX</h3>
-                <p class="overlay-desc">End-to-end fintech mobile app UI/UX design featuring 3-tap transfers, smart
-                  spending analytics, and WCAG AA accessible design tokens.</p>
-                <div class="overlay-tools">
-                  <span>Figma</span>
-                  <span>User Flows</span>
-                  <span>Design System</span>
-                  <span>Prototyping</span>
-                </div>
-                <div class="overlay-actions-row">
-                  <button class="btn btn-sm btn-light open-lightbox-btn" data-src="assets/finpulse-uiux.svg"
-                    data-title="FinPulse – Mobile Banking &amp; Budget UI/UX Case Study"
-                    data-category="UI/UX Product Design &amp; Prototyping"
-                    data-desc="Designed an end-to-end mobile banking and personal finance experience focused on reducing friction in everyday money management. Built a 42+ component design system, 3-tap peer transfer user flow, interactive donut/bar spend analytics, and WCAG AA high-contrast dark mode screens from low-fidelity wireframes to interactive prototypes."
-                    data-link="https://github.com/Deorasangam" data-link-label="Explore Case Study"
-                    id="btn-view-finpulse">
-                    <i class="fa-solid fa-expand"></i> View Details
-                  </button>
-                  <a href="#contact" class="btn btn-sm btn-primary project-ext-link">
-                    <i class="fa-solid fa-pen-nib"></i> Request Prototype
-                  </a>
-                </div>
-              </div>
-            </div>
-            <div class="project-info">
-              <div class="project-meta">
-                <span class="cat-badge uiux-badge">UI/UX Case Study</span>
-                <span class="project-year">2026</span>
-              </div>
-              <h3 class="project-card-title">FinPulse – Mobile Banking UI/UX</h3>
-              <p class="project-snippet">Fintech mobile UX case study with 3-tap money transfers, smart budget
-                visualizations, and a 42+ component accessible design system.</p>
-              <div class="project-card-footer">
-                <span class="tech-mini-tag">Figma &amp; Tokens</span>
-                <span class="tech-mini-tag">Mobile UX</span>
-                <span class="card-link-inline">
-                  <i class="fa-solid fa-expand"></i> Case Study
-                </span>
-              </div>
-            </div>
-          </article>
-
-          <!-- Project 5: MedCare Telehealth UX Platform -->
-          <article class="project-card" data-category="uiux frontend" id="project-card-medcare">
-            <div class="project-media-wrap">
-              <img src="assets/medcare-uiux.svg"
-                alt="MedCare Telehealth and Appointment Booking UX Platform Preview" class="project-img">
-              <div class="project-overlay">
-                <span class="overlay-tag">Healthcare Web &amp; App UX</span>
-                <h3 class="overlay-title">MedCare – Telehealth UX</h3>
-                <p class="overlay-desc">Patient-first telehealth booking experience designed around symptom triage,
-                  specialist matching, and accessible 1-click video consult scheduling.</p>
-                <div class="overlay-tools">
-                  <span>UX Research</span>
-                  <span>Journey Mapping</span>
-                  <span>Wireframes</span>
-                  <span>Accessible UI</span>
-                </div>
-                <div class="overlay-actions-row">
-                  <button class="btn btn-sm btn-light open-lightbox-btn" data-src="assets/medcare-uiux.svg"
-                    data-title="MedCare – Telehealth &amp; Appointment UX Platform"
-                    data-category="UI/UX Research &amp; Responsive Web Design"
-                    data-desc="Created a patient-centric telehealth consultation platform aimed at minimizing booking drop-offs across age groups. Conducted user journey mapping from symptom triage to HD video consultation, designed senior-friendly typography scales, and streamlined appointment selection into a clear 3-step responsive booking flow."
-                    data-link="https://github.com/Deorasangam" data-link-label="Explore UX Flow"
-                    id="btn-view-medcare">
-                    <i class="fa-solid fa-expand"></i> View Details
-                  </button>
-                  <a href="#contact" class="btn btn-sm btn-primary project-ext-link">
-                    <i class="fa-solid fa-pen-nib"></i> Discuss UX
-                  </a>
-                </div>
-              </div>
-            </div>
-            <div class="project-info">
-              <div class="project-meta">
-                <span class="cat-badge uiux-badge">UX Research &amp; UI</span>
-                <span class="project-year">2026</span>
-              </div>
-              <h3 class="project-card-title">MedCare – Telehealth Booking UX</h3>
-              <p class="project-snippet">Accessible healthcare UX platform streamlining specialist discovery, real-time
-                slot selection, and patient journey flows.</p>
-              <div class="project-card-footer">
-                <span class="tech-mini-tag">Journey Mapping</span>
-                <span class="tech-mini-tag">WCAG AA+</span>
-                <span class="card-link-inline">
-                  <i class="fa-solid fa-expand"></i> UX Flow
-                </span>
-              </div>
-            </div>
-          </article>
-
-          <!-- Project 6: Jodhpur The Blue Heaven Travel Brochure -->
+          <!-- Project 4: Jodhpur The Blue Heaven Travel Brochure -->
           <article class="project-card" data-category="uiux" id="project-card-jodhpur">
             <div class="project-media-wrap">
               <img src="assets/jodhpur-brochure.jpg"
@@ -834,7 +762,7 @@
             </div>
           </article>
 
-          <!-- Project 7: Voice of the Desert Editorial Spread -->
+          <!-- Project 5: Voice of the Desert Editorial Spread -->
           <article class="project-card" data-category="uiux" id="project-card-desert">
             <div class="project-media-wrap">
               <img src="assets/voice-of-the-desert.jpg"
@@ -879,7 +807,7 @@
             </div>
           </article>
 
-          <!-- Project 8: Groot Guava Drink Packaging Design -->
+          <!-- Project 6: Groot Guava Drink Packaging Design -->
           <article class="project-card" data-category="uiux" id="project-card-groot">
             <div class="project-media-wrap">
               <img src="assets/groot-packaging.jpg"
@@ -1127,14 +1055,15 @@
 
                         <div class="cv-proj-item">
                           <div class="cv-proj-head">
-                            <strong>UI/UX &amp; Visual Design Portfolio (FinPulse, MedCare &amp; Brand/Print)</strong>
+                            <strong>UI/UX &amp; Visual Design Showcase (Figma, Brand &amp; Print)</strong>
                             <span>UI/UX &amp; Design</span>
                           </div>
                           <ul>
-                            <li>Designed FinPulse (mobile banking UX with 3-tap transfers &amp; 42+ design tokens) and
-                              MedCare (accessible 3-step telehealth booking flow).</li>
-                            <li>Created high-craft visual systems including the Jodhpur trifold travel brochure, Voice
-                              of the Desert editorial spread, and Groot Guava 3D Tetra Pak packaging.</li>
+                            <li>Created high-craft visual &amp; information design projects including the Jodhpur trifold
+                              travel brochure, Voice of the Desert editorial spread, and Groot Guava 3D Tetra Pak
+                              packaging.</li>
+                            <li>Applied Figma wireframing, visual hierarchy, typography, and design systems to deliver
+                              cohesive user-facing layouts.</li>
                           </ul>
                         </div>
                       </div>
@@ -1237,12 +1166,12 @@
                     </div>
 
                     <div class="ats-proj">
-                      <p class="ats-proj-title">&#9632; UI/UX Case Studies &amp; Visual Design Showcase (FinPulse, MedCare, Brand &amp; Print)</p>
+                      <p class="ats-proj-title">&#9632; UI/UX &amp; Visual Design Showcase (Figma, Brand &amp; Print)</p>
                       <ul>
-                        <li>Designed FinPulse mobile banking UX (3-tap transfer flow, spend analytics, WCAG AA design
-                          system) and MedCare telehealth appointment UX (symptom triage to 1-click consultation).</li>
                         <li>Delivered visual communication &amp; brand projects including the Jodhpur trifold travel
                           brochure, Voice of the Desert magazine spread, and Groot Guava Drink 3D packaging.</li>
+                        <li>Applied Figma wireframing, prototyping, typography, and layout hierarchy for engaging user
+                          experiences.</li>
                       </ul>
                     </div>
                   </div>
@@ -1531,7 +1460,7 @@
   </div>
 
   <!-- Main JavaScript Logic -->
-  <script src="script.js?v=1.1"></script>
+  <script src="script.js?v=1.2"></script>
 </body>
 
 </html>
